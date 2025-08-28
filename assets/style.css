@@ -33,7 +33,7 @@
             color: #000000;
         }
         .section-1 {
-            background: url('/assets/Header%20Background.png') center / cover no-repeat;
+            background: url('Header\ Background.png') center / cover no-repeat;
             color: #ffffff;
             position: relative;
             overflow: hidden;
